@@ -21,8 +21,8 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.19.1",
-    "diff": "^5.1.0",
-    "glob": "^10.3.10",
+    "diff": "^9.0.0",
+    "glob": "^13.0.6",
     "minimatch": "^10.0.1",
     "zod-to-json-schema": "^3.23.5"
   },
@@ -33,6 +33,6 @@
     "@vitest/coverage-v8": "^2.1.8",
     "shx": "^0.3.4",
     "typescript": "^5.8.2",
-    "vitest": "^2.1.8"
+    "vitest": "^4.1.8"
   }
 }
